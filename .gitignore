@@ -1,0 +1,16 @@
+# --- eNSP : les flash.efz et vrpcfg.zip contiennent la config réelle (communauté SNMP) ---
+lab/**/flash.efz
+lab/**/*.zip
+lab/**/*.cfg
+# Les configs publiées sont dans configs/ avec <COMMUNAUTE> à la place du secret
+
+# --- Python / Jupyter ---
+__pycache__/
+*.pyc
+venv/
+.venv/
+.ipynb_checkpoints/
+
+# --- Sorties locales du PC (inventaire machine) ---
+outils/*.txt
+*.log

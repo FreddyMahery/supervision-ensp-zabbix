@@ -1,0 +1,448 @@
+# Phase 4 : supervision des 22 autres routeurs (R21, R24, R17 deja faits)
+# Ordre : coeur (R22, R23, R25), ABR (R4, R7, R11, R14), puis routeurs internes par region.
+# Chaque routeur : loopback 1.255.0.X/32 dans sa zone OSPF, SNMP v2c, syslog vers la VM (10.99.0.10).
+# Router ID fixes dans la config d'origine : l'ajout de la loopback ne les change pas.
+# Coller chaque bloc dans la console du routeur, puis repondre y au save.
+
+########## R22 (coeur, Antananarivo, loopback en zone 0) ##########
+system-view
+interface LoopBack0
+ ip address 1.255.0.22 255.255.255.255
+ quit
+ospf 1
+ area 0
+  network 1.255.0.22 0.0.0.0
+  quit
+ quit
+snmp-agent
+snmp-agent sys-info version v2c
+snmp-agent community read cipher <COMMUNAUTE>
+snmp-agent sys-info location Antananarivo-coeur
+info-center enable
+info-center loghost source LoopBack0
+info-center loghost 10.99.0.10
+quit
+save
+
+########## R23 (coeur, Antananarivo, loopback en zone 0) ##########
+system-view
+interface LoopBack0
+ ip address 1.255.0.23 255.255.255.255
+ quit
+ospf 1
+ area 0
+  network 1.255.0.23 0.0.0.0
+  quit
+ quit
+snmp-agent
+snmp-agent sys-info version v2c
+snmp-agent community read cipher <COMMUNAUTE>
+snmp-agent sys-info location Antananarivo-coeur
+info-center enable
+info-center loghost source LoopBack0
+info-center loghost 10.99.0.10
+quit
+save
+
+########## R25 (coeur, Antananarivo, loopback en zone 0) ##########
+system-view
+interface LoopBack0
+ ip address 1.255.0.25 255.255.255.255
+ quit
+ospf 1
+ area 0
+  network 1.255.0.25 0.0.0.0
+  quit
+ quit
+snmp-agent
+snmp-agent sys-info version v2c
+snmp-agent community read cipher <COMMUNAUTE>
+snmp-agent sys-info location Antananarivo-coeur
+info-center enable
+info-center loghost source LoopBack0
+info-center loghost 10.99.0.10
+quit
+save
+
+########## R4 (ABR, Mahajanga, loopback en zone 0) ##########
+system-view
+interface LoopBack0
+ ip address 1.255.0.4 255.255.255.255
+ quit
+ospf 1
+ area 0
+  network 1.255.0.4 0.0.0.0
+  quit
+ quit
+snmp-agent
+snmp-agent sys-info version v2c
+snmp-agent community read cipher <COMMUNAUTE>
+snmp-agent sys-info location Mahajanga-ABR
+info-center enable
+info-center loghost source LoopBack0
+info-center loghost 10.99.0.10
+quit
+save
+
+########## R7 (ABR, Antsiranana, loopback en zone 0) ##########
+system-view
+interface LoopBack0
+ ip address 1.255.0.7 255.255.255.255
+ quit
+ospf 1
+ area 0
+  network 1.255.0.7 0.0.0.0
+  quit
+ quit
+snmp-agent
+snmp-agent sys-info version v2c
+snmp-agent community read cipher <COMMUNAUTE>
+snmp-agent sys-info location Antsiranana-ABR
+info-center enable
+info-center loghost source LoopBack0
+info-center loghost 10.99.0.10
+quit
+save
+
+########## R11 (ABR, Toamasina, loopback en zone 0) ##########
+system-view
+interface LoopBack0
+ ip address 1.255.0.11 255.255.255.255
+ quit
+ospf 1
+ area 0
+  network 1.255.0.11 0.0.0.0
+  quit
+ quit
+snmp-agent
+snmp-agent sys-info version v2c
+snmp-agent community read cipher <COMMUNAUTE>
+snmp-agent sys-info location Toamasina-ABR
+info-center enable
+info-center loghost source LoopBack0
+info-center loghost 10.99.0.10
+quit
+save
+
+########## R14 (ABR, Toliara, loopback en zone 0) ##########
+system-view
+interface LoopBack0
+ ip address 1.255.0.14 255.255.255.255
+ quit
+ospf 1
+ area 0
+  network 1.255.0.14 0.0.0.0
+  quit
+ quit
+snmp-agent
+snmp-agent sys-info version v2c
+snmp-agent community read cipher <COMMUNAUTE>
+snmp-agent sys-info location Toliara-ABR
+info-center enable
+info-center loghost source LoopBack0
+info-center loghost 10.99.0.10
+quit
+save
+
+########## R1 (interne, Mahajanga, loopback en zone 1) ##########
+system-view
+interface LoopBack0
+ ip address 1.255.0.1 255.255.255.255
+ quit
+ospf 1
+ area 1
+  network 1.255.0.1 0.0.0.0
+  quit
+ quit
+snmp-agent
+snmp-agent sys-info version v2c
+snmp-agent community read cipher <COMMUNAUTE>
+snmp-agent sys-info location Mahajanga-interne
+info-center enable
+info-center loghost source LoopBack0
+info-center loghost 10.99.0.10
+quit
+save
+
+########## R2 (interne, Mahajanga, loopback en zone 1) ##########
+system-view
+interface LoopBack0
+ ip address 1.255.0.2 255.255.255.255
+ quit
+ospf 1
+ area 1
+  network 1.255.0.2 0.0.0.0
+  quit
+ quit
+snmp-agent
+snmp-agent sys-info version v2c
+snmp-agent community read cipher <COMMUNAUTE>
+snmp-agent sys-info location Mahajanga-interne
+info-center enable
+info-center loghost source LoopBack0
+info-center loghost 10.99.0.10
+quit
+save
+
+########## R3 (interne, Mahajanga, loopback en zone 1) ##########
+system-view
+interface LoopBack0
+ ip address 1.255.0.3 255.255.255.255
+ quit
+ospf 1
+ area 1
+  network 1.255.0.3 0.0.0.0
+  quit
+ quit
+snmp-agent
+snmp-agent sys-info version v2c
+snmp-agent community read cipher <COMMUNAUTE>
+snmp-agent sys-info location Mahajanga-interne
+info-center enable
+info-center loghost source LoopBack0
+info-center loghost 10.99.0.10
+quit
+save
+
+########## R5 (interne, Antsiranana, loopback en zone 2) ##########
+system-view
+interface LoopBack0
+ ip address 1.255.0.5 255.255.255.255
+ quit
+ospf 1
+ area 2
+  network 1.255.0.5 0.0.0.0
+  quit
+ quit
+snmp-agent
+snmp-agent sys-info version v2c
+snmp-agent community read cipher <COMMUNAUTE>
+snmp-agent sys-info location Antsiranana-interne
+info-center enable
+info-center loghost source LoopBack0
+info-center loghost 10.99.0.10
+quit
+save
+
+########## R6 (interne, Antsiranana, loopback en zone 2) ##########
+system-view
+interface LoopBack0
+ ip address 1.255.0.6 255.255.255.255
+ quit
+ospf 1
+ area 2
+  network 1.255.0.6 0.0.0.0
+  quit
+ quit
+snmp-agent
+snmp-agent sys-info version v2c
+snmp-agent community read cipher <COMMUNAUTE>
+snmp-agent sys-info location Antsiranana-interne
+info-center enable
+info-center loghost source LoopBack0
+info-center loghost 10.99.0.10
+quit
+save
+
+########## R8 (interne, Antsiranana, loopback en zone 2) ##########
+system-view
+interface LoopBack0
+ ip address 1.255.0.8 255.255.255.255
+ quit
+ospf 1
+ area 2
+  network 1.255.0.8 0.0.0.0
+  quit
+ quit
+snmp-agent
+snmp-agent sys-info version v2c
+snmp-agent community read cipher <COMMUNAUTE>
+snmp-agent sys-info location Antsiranana-interne
+info-center enable
+info-center loghost source LoopBack0
+info-center loghost 10.99.0.10
+quit
+save
+
+########## R9 (interne, Toamasina, loopback en zone 3) ##########
+system-view
+interface LoopBack0
+ ip address 1.255.0.9 255.255.255.255
+ quit
+ospf 1
+ area 3
+  network 1.255.0.9 0.0.0.0
+  quit
+ quit
+snmp-agent
+snmp-agent sys-info version v2c
+snmp-agent community read cipher <COMMUNAUTE>
+snmp-agent sys-info location Toamasina-interne
+info-center enable
+info-center loghost source LoopBack0
+info-center loghost 10.99.0.10
+quit
+save
+
+########## R10 (interne, Toamasina, loopback en zone 3) ##########
+system-view
+interface LoopBack0
+ ip address 1.255.0.10 255.255.255.255
+ quit
+ospf 1
+ area 3
+  network 1.255.0.10 0.0.0.0
+  quit
+ quit
+snmp-agent
+snmp-agent sys-info version v2c
+snmp-agent community read cipher <COMMUNAUTE>
+snmp-agent sys-info location Toamasina-interne
+info-center enable
+info-center loghost source LoopBack0
+info-center loghost 10.99.0.10
+quit
+save
+
+########## R12 (interne, Toamasina, loopback en zone 3) ##########
+system-view
+interface LoopBack0
+ ip address 1.255.0.12 255.255.255.255
+ quit
+ospf 1
+ area 3
+  network 1.255.0.12 0.0.0.0
+  quit
+ quit
+snmp-agent
+snmp-agent sys-info version v2c
+snmp-agent community read cipher <COMMUNAUTE>
+snmp-agent sys-info location Toamasina-interne
+info-center enable
+info-center loghost source LoopBack0
+info-center loghost 10.99.0.10
+quit
+save
+
+########## R13 (interne, Toliara, loopback en zone 5) ##########
+system-view
+interface LoopBack0
+ ip address 1.255.0.13 255.255.255.255
+ quit
+ospf 1
+ area 5
+  network 1.255.0.13 0.0.0.0
+  quit
+ quit
+snmp-agent
+snmp-agent sys-info version v2c
+snmp-agent community read cipher <COMMUNAUTE>
+snmp-agent sys-info location Toliara-interne
+info-center enable
+info-center loghost source LoopBack0
+info-center loghost 10.99.0.10
+quit
+save
+
+########## R15 (interne, Toliara, loopback en zone 5) ##########
+system-view
+interface LoopBack0
+ ip address 1.255.0.15 255.255.255.255
+ quit
+ospf 1
+ area 5
+  network 1.255.0.15 0.0.0.0
+  quit
+ quit
+snmp-agent
+snmp-agent sys-info version v2c
+snmp-agent community read cipher <COMMUNAUTE>
+snmp-agent sys-info location Toliara-interne
+info-center enable
+info-center loghost source LoopBack0
+info-center loghost 10.99.0.10
+quit
+save
+
+########## R16 (interne, Toliara, loopback en zone 5) ##########
+system-view
+interface LoopBack0
+ ip address 1.255.0.16 255.255.255.255
+ quit
+ospf 1
+ area 5
+  network 1.255.0.16 0.0.0.0
+  quit
+ quit
+snmp-agent
+snmp-agent sys-info version v2c
+snmp-agent community read cipher <COMMUNAUTE>
+snmp-agent sys-info location Toliara-interne
+info-center enable
+info-center loghost source LoopBack0
+info-center loghost 10.99.0.10
+quit
+save
+
+########## R18 (interne, Fianarantsoa, loopback en zone 4) ##########
+system-view
+interface LoopBack0
+ ip address 1.255.0.18 255.255.255.255
+ quit
+ospf 1
+ area 4
+  network 1.255.0.18 0.0.0.0
+  quit
+ quit
+snmp-agent
+snmp-agent sys-info version v2c
+snmp-agent community read cipher <COMMUNAUTE>
+snmp-agent sys-info location Fianarantsoa-interne
+info-center enable
+info-center loghost source LoopBack0
+info-center loghost 10.99.0.10
+quit
+save
+
+########## R19 (interne, Fianarantsoa, loopback en zone 4) ##########
+system-view
+interface LoopBack0
+ ip address 1.255.0.19 255.255.255.255
+ quit
+ospf 1
+ area 4
+  network 1.255.0.19 0.0.0.0
+  quit
+ quit
+snmp-agent
+snmp-agent sys-info version v2c
+snmp-agent community read cipher <COMMUNAUTE>
+snmp-agent sys-info location Fianarantsoa-interne
+info-center enable
+info-center loghost source LoopBack0
+info-center loghost 10.99.0.10
+quit
+save
+
+########## R20 (interne, Fianarantsoa, loopback en zone 4) ##########
+system-view
+interface LoopBack0
+ ip address 1.255.0.20 255.255.255.255
+ quit
+ospf 1
+ area 4
+  network 1.255.0.20 0.0.0.0
+  quit
+ quit
+snmp-agent
+snmp-agent sys-info version v2c
+snmp-agent community read cipher <COMMUNAUTE>
+snmp-agent sys-info location Fianarantsoa-interne
+info-center enable
+info-center loghost source LoopBack0
+info-center loghost 10.99.0.10
+quit
+save
+
+########## Verification depuis la VM ##########
+# for i in $(seq 1 25); do printf 'R%s ' $i; snmpget -v2c -c <COMMUNAUTE> -Oqv -t 2 -r 1 1.255.0.$i 1.3.6.1.2.1.1.5.0 || echo ECHEC; done

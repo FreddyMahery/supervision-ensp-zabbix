@@ -1,0 +1,15 @@
+,,Seuil (moyenne + 3 sigma),Seuil (moyenne + 3 sigma),IsolationForest (contamination 0.15),IsolationForest (contamination 0.15),Alarmes Zabbix brutes,Alarmes Zabbix brutes
+,,detectee,delai_s,detectee,delai_s,detectee,delai_s
+id,scenario,,,,,,
+1,lien_coeur,True,0.0,True,37.0,True,9.0
+2,pic_trafic,True,0.0,True,0.0,False,
+3,lien_instable,True,39.0,True,159.0,False,
+4,routeur_isole,True,18.0,True,18.0,True,0.0
+5,lien_coeur,False,,False,,True,53.0
+6,pic_trafic,True,0.0,True,17.0,False,
+7,lien_instable,False,,True,18.0,True,9.0
+8,routeur_isole,True,58.0,True,58.0,True,50.0
+9,lien_coeur,True,57.0,True,57.0,True,29.0
+10,pic_trafic,False,,True,0.0,False,
+11,lien_instable,False,,True,59.0,True,10.0
+12,routeur_isole,True,39.0,True,39.0,True,31.0

@@ -1,0 +1,72 @@
+eventid,debut,fin,routeur,severite,nom
+1694,1797235891,1797235951,R21,4,Huawei VRP: Unavailable by ICMP ping
+1695,1797235894,1797236013,R24,4,Huawei VRP: Unavailable by ICMP ping
+1696,1797235894,1797236015,R17,4,Huawei VRP: Unavailable by ICMP ping
+1697,1797235897,1797236015,R1,4,Huawei VRP: Unavailable by ICMP ping
+1698,1797235897,1797236017,R2,4,Huawei VRP: Unavailable by ICMP ping
+1699,1797235897,1797236017,R3,4,Huawei VRP: Unavailable by ICMP ping
+1700,1797235900,1797236019,R4,4,Huawei VRP: Unavailable by ICMP ping
+1701,1797235900,1797236019,R5,4,Huawei VRP: Unavailable by ICMP ping
+1702,1797235900,1797236021,R6,4,Huawei VRP: Unavailable by ICMP ping
+1703,1797235903,1797236021,R7,4,Huawei VRP: Unavailable by ICMP ping
+1704,1797235903,1797236024,R8,4,Huawei VRP: Unavailable by ICMP ping
+1705,1797235903,1797236024,R9,4,Huawei VRP: Unavailable by ICMP ping
+1706,1797235906,1797236024,R10,4,Huawei VRP: Unavailable by ICMP ping
+1707,1797235906,1797236026,R11,4,Huawei VRP: Unavailable by ICMP ping
+1708,1797235906,1797236026,R12,4,Huawei VRP: Unavailable by ICMP ping
+1709,1797235909,1797236028,R13,4,Huawei VRP: Unavailable by ICMP ping
+1710,1797235909,1797236028,R14,4,Huawei VRP: Unavailable by ICMP ping
+1711,1797235909,1797236030,R15,4,Huawei VRP: Unavailable by ICMP ping
+1712,1797235912,1797236030,R16,4,Huawei VRP: Unavailable by ICMP ping
+1713,1797235912,1797236032,R18,4,Huawei VRP: Unavailable by ICMP ping
+1714,1797235912,1797236032,R19,4,Huawei VRP: Unavailable by ICMP ping
+1715,1797235915,1797236034,R20,4,Huawei VRP: Unavailable by ICMP ping
+1716,1797235915,1797236034,R22,4,Huawei VRP: Unavailable by ICMP ping
+1717,1797235915,1797236036,R23,4,Huawei VRP: Unavailable by ICMP ping
+1718,1797235918,1797236036,R25,4,Huawei VRP: Unavailable by ICMP ping
+1932,1797236003,1797236552,R21,2,Huawei VRP: R21 has been restarted (uptime < 10m)
+2202,1797236020,1797236533,R1,2,Huawei VRP: R1 has been restarted (uptime < 10m)
+2385,1797236035,1797236548,R4,2,Huawei VRP: R4 has been restarted (uptime < 10m)
+2388,1797236035,1797236548,R10,2,Huawei VRP: R10 has been restarted (uptime < 10m)
+2403,1797236036,1797236559,R24,2,Huawei VRP: R24 has been restarted (uptime < 10m)
+2418,1797236038,1797236548,R25,2,Huawei VRP: R25 has been restarted (uptime < 10m)
+2419,1797236038,1797236538,R2,2,Huawei VRP: R2 has been restarted (uptime < 10m)
+2431,1797236039,1797236568,R22,2,Huawei VRP: R22 has been restarted (uptime < 10m)
+2432,1797236040,1797236553,R11,2,Huawei VRP: R11 has been restarted (uptime < 10m)
+2433,1797236040,1797236553,R5,2,Huawei VRP: R5 has been restarted (uptime < 10m)
+2441,1797236042,1797236543,R3,2,Huawei VRP: R3 has been restarted (uptime < 10m)
+2443,1797236043,1797236553,R18,2,Huawei VRP: R18 has been restarted (uptime < 10m)
+2454,1797236045,1797236558,R19,2,Huawei VRP: R19 has been restarted (uptime < 10m)
+2469,1797236050,1797236563,R20,2,Huawei VRP: R20 has been restarted (uptime < 10m)
+2470,1797236050,1797236533,R7,2,Huawei VRP: R7 has been restarted (uptime < 10m)
+2477,1797236051,1797236573,R15,2,Huawei VRP: R15 has been restarted (uptime < 10m)
+2517,1797236060,1797236573,R23,2,Huawei VRP: R23 has been restarted (uptime < 10m)
+2548,1797236063,1797236563,R13,2,Huawei VRP: R13 has been restarted (uptime < 10m)
+2550,1797236063,1797236558,R12,2,Huawei VRP: R12 has been restarted (uptime < 10m)
+2563,1797236066,1797236578,R16,2,Huawei VRP: R16 has been restarted (uptime < 10m)
+2590,1797236080,1797236561,R17,2,Huawei VRP: R17 has been restarted (uptime < 10m)
+2621,1797236091,1797236538,R8,2,Huawei VRP: R8 has been restarted (uptime < 10m)
+2632,1797236095,1797236558,R6,2,Huawei VRP: R6 has been restarted (uptime < 10m)
+2637,1797236097,1797236543,R9,2,Huawei VRP: R9 has been restarted (uptime < 10m)
+2652,1797236120,1797236568,R14,2,Huawei VRP: R14 has been restarted (uptime < 10m)
+2692,1797238592,1797242492,R21,3,Huawei VRP: Interface Ethernet0/0/1(): Link down
+2693,1797238597,1797238897,R25,3,Huawei VRP: Interface Ethernet0/0/1(): Link down
+2725,1797238839,1797239020,R5,2,Huawei VRP: High ICMP ping response time
+2748,1797240474,1797240534,R20,2,Huawei VRP: High ICMP ping response time
+2750,1797240594,1797240654,R20,2,Huawei VRP: High ICMP ping response time
+2752,1797240772,1797241072,R14,3,Huawei VRP: Interface Ethernet0/0/1(): Link down
+2753,1797240774,1797241074,R15,3,Huawei VRP: Interface Ethernet0/0/0(): Link down
+2754,1797240888,1797241128,R13,4,Huawei VRP: Unavailable by ICMP ping
+2784,1797241597,1797241897,R25,3,Huawei VRP: Interface Ethernet0/0/1(): Link down
+2785,1797241840,1797241959,R5,2,Huawei VRP: High ICMP ping response time
+2793,1797242991,1797243291,R18,3,Huawei VRP: Interface Ethernet0/0/0(): Link down
+2795,1797243772,1797244072,R14,3,Huawei VRP: Interface Ethernet0/0/1(): Link down
+2796,1797243774,1797244074,R15,3,Huawei VRP: Interface Ethernet0/0/0(): Link down
+2797,1797243888,1797244068,R13,4,Huawei VRP: Unavailable by ICMP ping
+2828,1797244532,1797244832,R21,3,Huawei VRP: Interface Ethernet0/0/1(): Link down
+2829,1797244537,1797244837,R25,3,Huawei VRP: Interface Ethernet0/0/1(): Link down
+2830,1797244780,1797244959,R5,2,Huawei VRP: High ICMP ping response time
+2834,1797245951,1797246251,R17,3,Huawei VRP: Interface Ethernet0/0/1(): Link down
+2836,1797246712,1797247012,R14,3,Huawei VRP: Interface Ethernet0/0/1(): Link down
+2837,1797246714,1797247014,R15,3,Huawei VRP: Interface Ethernet0/0/0(): Link down
+2838,1797246828,1797247068,R13,4,Huawei VRP: Unavailable by ICMP ping

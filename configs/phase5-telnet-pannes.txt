@@ -1,0 +1,17 @@
+# Phase 5 : telnet pour le script provoquer_pannes.py
+# A coller sur R21, R17, R14 et R15 seulement (les routeurs dont le script coupe une interface).
+# Remplacer <MDP_TELNET> par le mot de passe choisi (jamais publie dans le depot).
+
+system-view
+aaa
+ local-user pannes password cipher <MDP_TELNET>
+ local-user pannes privilege level 15
+ local-user pannes service-type telnet
+ quit
+user-interface vty 0 4
+ authentication-mode aaa
+ user privilege level 15
+ quit
+telnet server enable
+quit
+save

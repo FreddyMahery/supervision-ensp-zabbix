@@ -1,0 +1,85 @@
+# Phase 3 : pont eNSP <-> VM et premiers routeurs supervises (R21, R24, R17)
+# Plan d'adressage de supervision :
+#   - Reseau VM <-> R21 : 10.99.0.0/24 (R21 = .2, VM = .10 sur enp0s9), en zone 0, interface passive
+#     Lien : Cloud eNSP port 2 en UDP public (ecoute 30000, pair 127.0.0.1:30001) <-> carte 3 de la VM
+#     en tunnel UDP VirtualBox (sport 30001, dport 30000). Pas de WinPcap/Npcap necessaire.
+#   - Acces Windows -> VM : Host-Only 192.168.56.10 (SSH, interface web Zabbix)
+#   - Loopback de supervision : 1.255.0.X/32 ou X = numero du routeur (R21 -> 1.255.0.21)
+#     Zabbix interroge la loopback : elle reste joignable tant que le routeur vit, meme si un lien tombe.
+# Remplacer <COMMUNAUTE> par la communaute SNMP choisie (jamais publiee dans le depot).
+# Chaque bloc se colle tel quel dans la console du routeur (vue utilisateur <Rxx>).
+
+########## R21 (coeur, zone 0) ##########
+system-view
+interface GigabitEthernet0/0/2
+ description Vers-VM-supervision
+ ip address 10.99.0.2 255.255.255.0
+ quit
+interface LoopBack0
+ ip address 1.255.0.21 255.255.255.255
+ quit
+ospf 1
+ silent-interface GigabitEthernet0/0/2
+ area 0
+  network 10.99.0.0 0.0.0.255
+  network 1.255.0.21 0.0.0.0
+  quit
+ quit
+snmp-agent
+snmp-agent sys-info version v2c
+snmp-agent community read cipher <COMMUNAUTE>
+snmp-agent sys-info location Antananarivo-coeur
+info-center enable
+info-center loghost source LoopBack0
+info-center loghost 10.99.0.10
+quit
+save
+
+########## R24 (coeur, zone 0) ##########
+system-view
+interface LoopBack0
+ ip address 1.255.0.24 255.255.255.255
+ quit
+ospf 1
+ area 0
+  network 1.255.0.24 0.0.0.0
+  quit
+ quit
+snmp-agent
+snmp-agent sys-info version v2c
+snmp-agent community read cipher <COMMUNAUTE>
+snmp-agent sys-info location Antananarivo-coeur
+info-center enable
+info-center loghost source LoopBack0
+info-center loghost 10.99.0.10
+quit
+save
+
+########## R17 (ABR zone 0 / zone 4) ##########
+system-view
+interface LoopBack0
+ ip address 1.255.0.17 255.255.255.255
+ quit
+ospf 1
+ area 0
+  network 1.255.0.17 0.0.0.0
+  quit
+ quit
+snmp-agent
+snmp-agent sys-info version v2c
+snmp-agent community read cipher <COMMUNAUTE>
+snmp-agent sys-info location ABR-zone4
+info-center enable
+info-center loghost source LoopBack0
+info-center loghost 10.99.0.10
+quit
+save
+
+########## Heure des routeurs (sur chacun, en vue utilisateur, avant les pannes) ##########
+# clock timezone MG add 03:00:00
+# clock datetime HH:MM:SS AAAA-MM-JJ      (heure actuelle de Madagascar)
+
+########## Verifications depuis la VM ##########
+# ping -c 3 10.99.0.2
+# ping -c 3 1.255.0.21 ; ping -c 3 1.255.0.24 ; ping -c 3 1.255.0.17
+# snmpwalk -v2c -c <COMMUNAUTE> 1.255.0.21 1.3.6.1.2.1.1

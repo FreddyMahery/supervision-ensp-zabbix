@@ -1,0 +1,15 @@
+# Lien VM <-> eNSP par tunnel UDP (contourne WinPcap/Npcap, incompatibles avec le Cloud eNSP sous Windows 11)
+# VirtualBox (VM eteinte) :
+VBoxManage modifyvm supervision --nicpromisc2 allow-all
+VBoxManage modifyvm supervision --nic3 generic --nicgenericdrv3 UDPTunnel --nicproperty3 dest=127.0.0.1 --nicproperty3 sport=30001 --nicproperty3 dport=30000 --nicpromisc3 allow-all
+# eNSP Cloud : port 1 = UDP interne (relie a R21 GE0/0/2) ; port 2 = UDP, "Public UDP Port", ecoute 30000, pair 127.0.0.1:30001 ;
+#              mappage 1 <-> 2, Two-way channel.
+# VM /etc/network/interfaces :
+auto enp0s8
+iface enp0s8 inet static
+    address 192.168.56.10/24
+
+auto enp0s9
+iface enp0s9 inet static
+    address 10.99.0.10/24
+    up ip route add 1.0.0.0/8 via 10.99.0.2
