@@ -6,6 +6,12 @@ Zabbix collecte les mesures en SNMP, les routeurs envoient leur syslog, puis j'a
 (lien coupé, routeur isolé, pic de trafic, lien instable). Un script Python les détecte et regroupe les alarmes.
 Chaque panne est horodatée dans `data/pannes.csv`, ce qui permet de **mesurer** ce que chaque méthode trouve vraiment.
 
+**En bref** : 25 routeurs supervisés · 12 pannes provoquées · 86 % des minutes signalées par l'IA tombent dans une panne
+(41 % au hasard) · 21 alarmes regroupées en 12 incidents.
+
+[Résultats](#résultats) · [Architecture](#architecture) · [Guides pas à pas](docs/README.md) · [Limites](#limites) ·
+[Reproduire](#reproduire) · [Captures](#captures) · [Page du projet dans mon portfolio](https://freddy-mahery-nomena.netlify.app/projets/supervision-ensp.html)
+
 ![Tableau de bord Zabbix « Réseau national »](captures/02-dashboard-reseau-national.png)
 
 ## Résultats

@@ -20,7 +20,7 @@ flowchart LR
 | [01](../captures/01-carte-reseau-national.png) carte du réseau | Monitoring → Maps → « Reseau national » | Carte créée par script | 25 routeurs et 30 liens, état en couleur |
 | [02](../captures/02-dashboard-reseau-national.png) tableau de bord | Dashboards → « Reseau national » | | Vue d'exploitation : problèmes, disponibilité, carte |
 | [03](../captures/03-dashboard-trafic-coeur.png) trafic du cœur | Même tableau de bord, graphe | Période : dernière heure | Collecte des débits sur les liens du cœur |
-| [04](../captures/04-alarmes-redemarrage-lab.png) redémarrage du lab | Monitoring → Problems | | Le redémarrage de 11 h 10 : 25 « Unavailable » puis 25 « restarted » |
+| [04](../captures/04-alarmes-redemarrage-lab.png) redémarrage du lab | Tableau de bord, « Problemes en cours » | | Les alarmes « restarted » après le redémarrage de 11 h 10, résolues |
 | [05](../captures/05-trafic-campagne-3-pics.png) trafic pendant la campagne | Graphe du tableau de bord | Période : 11:50 → 14:30 | Les 3 pics de trafic vers R16 |
 | [06](../captures/06-alarmes-campagne-historique.png) alarmes de la campagne | Monitoring → Problems | **Show : History**, période 11:50 → 14:30 | Les 21 alarmes de la campagne, avec leur durée |
 | [07](../captures/07-hotes-phase3-R17-R21-R24.png) premiers hôtes | Data collection → Hosts | | Phase 3 : R17, R21, R24 avec SNMP vert |
@@ -30,7 +30,7 @@ flowchart LR
 > **Piège rencontré.** Le premier essai de la capture 06 était en mode *Recent problems* : Zabbix n'y affiche que
 > les problèmes encore ouverts ou fermés depuis peu. Pour voir une campagne terminée, il faut **Show : History**.
 
-Avant de publier une capture, vérifier qu'elle ne montre ni mot de passe, ni communauté SNMP (champ des macros,
+Les captures sont recadrées sur Zabbix, sans la barre du navigateur. Avant de publier une capture, vérifier qu'elle ne montre ni mot de passe, ni communauté SNMP (champ des macros,
 détail d'une interface SNMP), ni adresse personnelle.
 
 ## Où taper quoi
