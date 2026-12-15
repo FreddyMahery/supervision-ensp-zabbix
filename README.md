@@ -10,7 +10,7 @@ Chaque panne est horodatée dans `data/pannes.csv`, ce qui permet de **mesurer**
 (41 % au hasard) · 21 alarmes regroupées en 12 incidents.
 
 [Résultats](#résultats) · [Architecture](#architecture) · [Guides pas à pas](docs/README.md) · [Limites](#limites) ·
-[Reproduire](#reproduire) · [Captures](#captures) · [Page du projet dans mon portfolio](https://freddy-mahery-nomena.netlify.app/projets/supervision-ensp.html)
+[Reproduire](#reproduire) · [Captures](#captures) · [Page du projet dans mon portfolio](https://freddy-mahery-nomena.dev/projets/supervision-ensp.html)
 
 ![Tableau de bord Zabbix « Réseau national »](captures/02-dashboard-reseau-national.png)
 
