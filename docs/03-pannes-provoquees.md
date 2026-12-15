@@ -160,7 +160,7 @@ Avant la campagne, à 11 h 10, le lab entier a été redémarré : 25 alarmes «
 | 1 lien_coeur | Link down R21 (11:56:32) et R25 (11:56:37), puis ping lent R5 (12:00:39) |
 | 2 pic_trafic | aucune |
 | 3 lien_instable | aucune pendant la panne. Ping lent R20 à 12:27:54 et 12:29:54, 3 min après la fin |
-| 4 routeur_isole | Link down R14 et R15 (12:32:52), R13 injoignable (12:34:48) |
+| 4 routeur_isole | Link down R14 (12:32:52) et R15 (12:32:54), R13 injoignable (12:34:48) |
 | 5 lien_coeur | Link down R25 seulement (12:46:37) : l'alarme R21 de la panne 1 était restée ouverte jusqu'à 13:01. Ping lent R5 (12:50:40) |
 | 6 pic_trafic | aucune |
 | 7 lien_instable | Link down R18 (13:09:51) |

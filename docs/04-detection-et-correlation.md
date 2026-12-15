@@ -201,4 +201,4 @@ Limites constatées :
 - **Rattachement à une panne par le temps seul.** Les alarmes R20 (12:27 et 12:29) sont une conséquence de la panne 3
   (lien R17-R18 instable, R20 est derrière R18), mais elles arrivent 3 min 11 s après sa fin. L'incident est donc
   rattaché à la panne 4, dont la fenêtre de tolérance commence à 12:29:42. Cela ne change pas le nombre de pannes
-  détectées par Zabbix (R14 et R15 sonnent à 12:32:52), mais son délai pour la panne 4 est affiché à 0 s au lieu de 10 s.
+  détectées par Zabbix (R14 et R15 sonnent à 12:32:52 et 12:32:54), mais son délai pour la panne 4 est affiché à 0 s au lieu de 10 s.
